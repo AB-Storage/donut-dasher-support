@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donut Dasher — Accessibility</title>
+<meta name="description" content="Accessibility statement for Donut Dasher: our commitment, supported features, and how to reach us.">
+<style>
+  :root{ --cream:#fff7ec; --card:#fffdf8; --ink:#3a2a22; --muted:#6b5546; --accent:#c2185b; --line:#eaddc9; }
+  *{box-sizing:border-box}
+  body{ margin:0; font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--cream); }
+  a{ color:var(--accent); } a:focus-visible{ outline:3px solid var(--accent); outline-offset:3px; border-radius:6px; }
+  .skip-link{ position:absolute; top:-48px; left:12px; background:var(--accent); color:#fff; padding:10px 16px; border-radius:8px; font-weight:700; text-decoration:none; z-index:99; transition:top .15s; }
+  .skip-link:focus{ top:12px; }
+  header{ background:linear-gradient(180deg,#ffd9e7,#ffe7d6); border-bottom:1px solid var(--line); }
+  .wrap{ max-width:760px; margin:0 auto; padding:28px 20px; }
+  h1{ font-size:28px; margin:0; color:#7a1840; } h2{ font-size:20px; margin:30px 0 8px; color:#7a1840; }
+  .tag{ color:var(--muted); margin:4px 0 0; }
+  nav a{ display:inline-block; min-height:44px; line-height:44px; margin-right:18px; font-weight:600; }
+  footer{ border-top:1px solid var(--line); color:var(--muted); font-size:15px; }
+  ul{ padding-left:1.2em }
+  @media (prefers-reduced-motion: reduce){ *{ transition-duration:.01ms !important; animation-duration:.01ms !important; } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header>
+  <div class="wrap">
+    <h1>Accessibility Statement</h1>
+    <p class="tag">Donut Dasher &middot; Last updated June 5, 2026</p>
+    <nav aria-label="Primary"><a href="index.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="accessibility.html">Accessibility</a></nav>
+  </div>
+</header>
+<main id="main-content" class="wrap">
+  <p>We want <strong>Donut Dasher</strong> to be enjoyable for as many players as possible. We're committed to improving accessibility over time and welcome your feedback.</p>
+
+  <h2>Our standard</h2>
+  <p>This support website is built to meet <strong>WCAG 2.1 Level AA</strong>: semantic structure, a skip link, visible keyboard focus, descriptive links, sufficient color contrast, and respect for the "reduce motion" setting. We aim for the spirit of these guidelines across the product, in line with the ADA's goal of equal access.</p>
+
+  <h2>Accessibility features in the game</h2>
+  <ul>
+    <li><strong>Large, high-contrast visuals</strong> — chunky, clearly-shaped objects and bright, readable colors designed to be easy to parse at a glance.</li>
+    <li><strong>Simple one-thumb controls</strong> — tap-to-move or an on-screen joystick; no complex gestures, timing-critical inputs, or precise dexterity required.</li>
+    <li><strong>Relaxed difficulty options</strong> — a Cozy mode with no fail state for low-pressure play.</li>
+    <li><strong>No flashing or strobing content</strong> — the game avoids rapid flashing that could affect photosensitive players.</li>
+    <li><strong>Respects system text size and Reduce Motion</strong> where applicable to its interface.</li>
+  </ul>
+
+  <h2>Known limitations</h2>
+  <p>Donut Dasher is a visual, real-time game rendered on a graphics canvas, so full screen-reader narration of gameplay is not yet available. We're actively looking at ways to improve support for assistive technologies.</p>
+
+  <h2>Tell us about a barrier</h2>
+  <p>If you hit an accessibility barrier or have a suggestion, please email <a href="mailto:arvinbaromawfg@gmail.com?subject=Donut%20Dasher%20Accessibility">arvinbaromawfg@gmail.com</a>. Tell us the device, iOS version, and what you were trying to do, and we'll do our best to help and to fix it in a future update.</p>
+</main>
+<footer><div class="wrap"><p>&copy; 2026 Arvin Baroma.</p></div></footer>
+</body>
+</html>
